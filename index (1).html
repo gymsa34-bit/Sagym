@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA Gym, Bankmore Dhanbad | Gym & Gym Equipment Store</title>
+<meta name="description" content="SA Gym in Bankmore, Dhanbad: unisex gym with imported machines, steam bath, yoga, zumba and lockers. Also a gym equipment store at Chhath Puja Talab, Bankmore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15110e;--bg2:#1d1814;--ink:#f3ead6;--mute:#b3a78f;--gold:#c9a24b;--gold2:#e6c878;--wine:#5a1b22;--line:rgba(201,162,75,.25);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
+.sub{color:var(--mute);max-width:56ch;margin-bottom:36px}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(21,17,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.7rem var(--serif);letter-spacing:.06em;text-decoration:none;color:var(--gold2)}
+.links{display:flex;gap:26px;list-style:none;padding:0}
+.links a{text-decoration:none;color:var(--mute);font-size:.95rem}
+.links a:hover{color:var(--gold2)}
+#mb{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 12px;border-radius:6px;font:inherit}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1408;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 .95rem var(--sans);box-shadow:0 8px 24px rgba(201,162,75,.28),0 2px 0 rgba(255,255,255,.35) inset;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(201,162,75,.45),0 2px 0 rgba(255,255,255,.35) inset}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--gold);box-shadow:none}
+/* hero */
+#home{min-height:88vh;display:flex;align-items:center;padding:60px 0;background:
+radial-gradient(900px 500px at 75% 30%,rgba(201,162,75,.18),transparent 60%),
+linear-gradient(180deg,rgba(21,17,14,.55),var(--bg)),url(images/hero.jpg) center/cover,var(--bg)}
+#home h1{font-size:clamp(3rem,10vw,6.4rem);letter-spacing:.01em;text-shadow:0 0 40px rgba(201,162,75,.35);animation:rise 1s both}
+#home p{max-width:46ch;color:var(--mute);margin:18px 0 30px;font-size:1.1rem;animation:rise 1s .2s both}
+.cta{display:flex;gap:14px;flex-wrap:wrap;animation:rise 1s .4s both}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;color:var(--mute);font-size:.95rem;animation:rise 1s .6s both}
+.facts b{color:var(--ink);display:block;font-weight:700}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* facilities */
+#facilities{background:var(--bg2)}
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.fac div{padding:26px 22px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#241d17,#181310);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.fac h3{font-size:1.5rem;color:var(--gold2);margin-bottom:6px}
+.fac p{color:var(--mute);font-size:.95rem}
+/* membership */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.plan{padding:30px 24px;border-radius:16px;border:1px solid var(--line);background:#1b1612;box-shadow:0 18px 40px rgba(0,0,0,.5);transition:transform .25s,box-shadow .25s}
+.plan:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.6),0 0 30px rgba(201,162,75,.18)}
+.plan.best{background:linear-gradient(160deg,var(--wine),#2a0f13);border-color:var(--gold)}
+.plan h3{font-size:1.4rem;color:var(--mute)}
+.price{font:700 2.8rem var(--serif);color:var(--gold2);margin:8px 0}
+.plan small{color:var(--mute);display:block}
+/* store */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.filters button{background:none;border:1px solid var(--line);color:var(--mute);padding:8px 18px;border-radius:999px;font:500 .9rem var(--sans);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--gold);color:#1a1408;border-color:var(--gold)}
+#count{color:var(--mute);margin:14px 0 22px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:#1b1612;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.ph{aspect-ratio:4/3;background:#221c17;display:grid;place-items:center;color:var(--mute);font-size:.85rem}
+.ph img{width:100%;height:100%;object-fit:contain}
+.card .in{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.3rem}
+.card .cat{color:var(--mute);font-size:.85rem}
+.card .btn{margin-top:auto;text-align:center;padding:10px 16px;font-size:.88rem}
+/* reviews, faq, contact */
+#reviews{background:var(--bg2)}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.rev blockquote{padding:24px;border:1px solid var(--line);border-radius:14px;background:#181310}
+.rev cite{display:block;margin-top:10px;color:var(--gold2);font-style:normal;font-weight:700}
+.empty{color:var(--mute);border:1px dashed var(--line);border-radius:14px;padding:26px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:600 1.35rem var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--gold2);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:10px;max-width:62ch}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.contact div{padding:24px;border:1px solid var(--line);border-radius:14px;background:#1b1612}
+.contact h3{color:var(--gold2);font-size:1.4rem;margin-bottom:6px}
+footer{padding:28px 0;text-align:center;color:var(--mute);font-size:.88rem;border-top:1px solid var(--line)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 22px rgba(37,211,102,.5);text-decoration:none;color:#fff;font:700 .8rem var(--sans)}
+@media(max-width:760px){
+ #mb{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px 20px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}
+ section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">SA GYM</a>
+<button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul class="links" id="menu">
+<li><a href="#facilities">Facilities</a></li><li><a href="#membership">Membership</a></li><li><a href="#store">Store</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<section id="home"><div class="wrap">
+<h1>SA Gym</h1>
+<p>Train on imported machines in a clean, unisex gym in Bankmore, Dhanbad. Gym equipment for your home or your own gym is available at our store.</p>
+<div class="cta"><a class="btn" href="#membership">See memberships</a><a class="btn ghost" href="#store">Browse the equipment store</a></div>
+<div class="facts"><span><b>Mon to Sat</b>6 AM to 9:30 PM</span><span><b>Goodwill Property</b>Ground floor, Bankmore</span><span><b>Call</b>93340 46907</span></div>
+</div></section>
+
+<section id="facilities"><div class="wrap">
+<h2>Everything you need to train</h2>
+<p class="sub">One gym for men and women, with the equipment and extras that make training regular.</p>
+<div class="fac">
+<div><h3>Unisex gym</h3><p>Open to everyone, with a comfortable training floor.</p></div>
+<div><h3>Imported machines</h3><p>Imported machines for strength and cardio.</p></div>
+<div><h3>Steam bath</h3><p>Relax and recover after your workout.</p></div>
+<div><h3>Yoga and Zumba</h3><p>Group sessions to mix up your routine.</p></div>
+<div><h3>Private locker</h3><p>Keep your things safe while you train.</p></div>
+</div></div></section>
+
+<section id="membership"><div class="wrap">
+<h2>Membership plans</h2>
+<p class="sub">The 1 month plan includes the admission fee. Longer plans cost less per month.</p>
+<div class="plans">
+<div class="plan"><h3>1 month</h3><div class="price">₹2,500</div><small>Admission included</small></div>
+<div class="plan"><h3>3 months</h3><div class="price">₹5,000</div><small>About ₹1,667 per month</small></div>
+<div class="plan"><h3>6 months</h3><div class="price">₹8,500</div><small>About ₹1,417 per month</small></div>
+<div class="plan best"><h3>1 year</h3><div class="price">₹14,000</div><small>About ₹1,167 per month, lowest rate</small></div>
+</div>
+<p style="margin-top:28px"><a class="btn" id="joinBtn" href="#">Ask about joining on WhatsApp</a></p>
+</div></section>
+
+<section id="store"><div class="wrap">
+<h2>Gym equipment store</h2>
+<p class="sub">Visit our shop at Chhath Puja Talab, Bankmore. Choose a machine and send an inquiry on WhatsApp for price and availability.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+<p id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+<p class="sub" style="margin:24px 0 0;font-size:.88rem">Images are for representation. Actual product finish and colour may vary.</p>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<h2>What members say</h2>
+<div class="rev" id="rev"></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Common questions</h2>
+<details><summary>What are the gym timings?</summary><p>We are open Monday to Saturday, from 6 AM to 9:30 PM.</p></details>
+<details><summary>How much is the membership?</summary><p>1 month is ₹2,500 with admission included. 3 months is ₹5,000, 6 months is ₹8,500 and 1 year is ₹14,000.</p></details>
+<details><summary>Is the gym open to women?</summary><p>Yes. SA Gym is a unisex gym.</p></details>
+<details><summary>Do you have lockers?</summary><p>Yes, private lockers are available.</p></details>
+<details><summary>What else do you offer besides machines?</summary><p>We have a steam bath, and yoga and Zumba sessions.</p></details>
+<details><summary>Where can I buy gym equipment?</summary><p>Visit our store at Chhath Puja Talab, Bankmore, or send an inquiry from the store section on WhatsApp.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Visit or call us</h2>
+<p class="sub">Come by for a trial visit, or message us before you travel.</p>
+<div class="contact">
+<div><h3>SA Gym</h3><p>Goodwill Property, ground floor, Bankmore, Dhanbad</p><p>Mon to Sat, 6 AM to 9:30 PM</p></div>
+<div><h3>Equipment store</h3><p>Chhath Puja Talab, Bankmore, Dhanbad</p><p><a href="https://www.google.com/maps/search/?api=1&query=SA+Gym+Bankmore+Dhanbad" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+<div><h3>Contact</h3><p><a href="tel:+919334046907">93340 46907</a> / <a href="tel:+919835529622">98355 29622</a></p><p><a href="mailto:gymsa34@gmail.com">gymsa34@gmail.com</a></p></div>
+</div></div></section>
+</main>
+<footer>© <span id="yr"></span> SA Gym, Bankmore, Dhanbad</footer>
+<a class="wa" id="waFab" href="#" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+/* ===== EDIT HERE ===== */
+const WA = "919334046907";
+/* Each category lists [model name, image file name without .webp]. Images go in the images folder. */
+const CATALOG = [
+ ["Treadmills",[["TM 3500","tm-3500"],["TM 3000","tm-3000"],["TM 485","tm-485"],["TM 1600","tm-1600"],["TM 340","tm-340"],["CC 100","cc-100"]]],
+ ["Cross Trainers",[["CT 668","ct-668"],["CT 667","ct-667"],["CT 666","ct-666"],["CT 663","ct-663"],["CT 656","ct-656"],["CT 654 PRO","ct-654-pro"]]],
+ ["Bikes and Rowers",[["SP 2300","sp-2300"],["SP 2296","sp-2296"],["SP 2284","sp-2284"],["AB 636","ab-636"],["REC 832P","rec-832p"],["WT 1721","wt-1721"]]],
+ ["Benches",[["FF 120 PRO","ff-120-pro"],["FF 122 PRO","ff-122-pro"],["FF 126 PRO","ff-126-pro"],["OIB 2168","oib-2168"],["ODB 2169","odb-2169"],["PB 2175","pb-2175"]]],
+ ["Strength Machines",[["ELITE 804","elite-804"],["ELITE 806","elite-806"],["ML 147","ml-147"],["ML 148","ml-148"],["ML 109","ml-109"],["AX 801","ax-801"]]],
+ ["Leg Press and Squat",[["FF 136 PRO","ff-136-pro"],["MD 636","md-636"],["RHINO 727 PLUS","rhino-727-plus"],["RG 915","rg-915"],["PL 331","pl-331"],["FF 137 PRO","ff-137-pro"]]],
+ ["Smith and Multi Station",[["ELITE 865","elite-865"],["MT 255 PRO","mt-255-pro"],["MD 655","md-655"],["RHINO 739 PLUS","rhino-739-plus"],["RHINO 841 MAX","rhino-841-max"],["FSP 01","fsp-01"]]],
+ ["Racks and Storage",[["DR 2171","dr-2171"],["DR 2161","dr-2161"],["SS 2173","ss-2173"],["PS 2172","ps-2172"],["BB 2135","bb-2135"],["HE 2165","he-2165"]]],
+ ["Weights and Accessories",[["Rubber Hex Dumbbells","rubber-hex-dumbbells"],["Olympic Barbell 7 ft","olympic-barbell-7ft"],["Rubber Weight Plates","rubber-weight-plates"],["Kettlebells","kettlebells"],["EZ Curl Bar","ez-curl-bar"],["Gym Mats and Rubber Flooring","gym-mats"]]],
+ ["Wellness and Others",[["SB 001","sb-001"],["SB 002","sb-002"],["CM 1575","cm-1575"],["SC 55","sc-55"],["ABC 1601 PRO","abc-1601-pro"],["TT 5001","tt-5001"]]]
+].flatMap(([cat,items]) => items.map(([name,slug]) => ({name,cat,img:`images/${slug}.webp`})));
+/* Add real member reviews here: {name:"Name",text:"Review text"}. Section shows a message while empty. */
+const REVIEWS = [];
+/* ===================== */
+const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.getElementById("joinBtn").href = wa("Hello SA Gym, I want to know about membership.");
+document.getElementById("waFab").href = wa("Hello SA Gym, I have a query.");
+document.getElementById("yr").textContent = new Date().getFullYear();
+const mb = document.getElementById("mb"), menu = document.getElementById("menu");
+mb.onclick = () => { const o = menu.classList.toggle("open"); mb.setAttribute("aria-expanded", o) };
+menu.onclick = e => { if (e.target.tagName === "A") { menu.classList.remove("open"); mb.setAttribute("aria-expanded", false) } };
+
+const cats = ["All", ...new Set(CATALOG.map(m => m.cat))];
+let active = "All";
+const f = document.getElementById("filters"), g = document.getElementById("grid"), c = document.getElementById("count");
+const esc = s => String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+function draw(){
+ f.innerHTML = cats.map(k => `<button aria-pressed="${k===active}" data-k="${esc(k)}">${esc(k)}</button>`).join("");
+ const list = CATALOG.filter(m => active === "All" || m.cat === active);
+ c.textContent = `${list.length} ${list.length===1?"machine":"machines"} in the store catalogue`;
+ g.innerHTML = list.map(m => `<article class="card"><div class="ph"><img src="${esc(m.img)}" alt="${esc(m.name)}" loading="lazy" onerror="this.replaceWith(document.createTextNode('Photo coming soon'))"></div>
+ <div class="in"><h3>${esc(m.name)}</h3><span class="cat">${esc(m.cat)}</span>
+ <a class="btn" target="_blank" rel="noopener" href="${wa("Hello SA Gym, I want to know the price of: "+m.name)}">Ask price on WhatsApp</a></div></article>`).join("");
+}
+f.onclick = e => { const b = e.target.closest("button"); if (b) { active = b.dataset.k; draw() } };
+draw();
+document.getElementById("rev").innerHTML = REVIEWS.length
+ ? REVIEWS.map(r => `<blockquote>${esc(r.text)}<cite>${esc(r.name)}</cite></blockquote>`).join("")
+ : `<p class="empty">Member reviews will appear here soon.</p>`;
+</script>
+</body>
+</html>
